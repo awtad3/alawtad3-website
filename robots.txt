@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alawtad3.com/sitemap.xml
